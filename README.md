@@ -17,6 +17,7 @@ The goal of this project is to:
 - Support cash flow management through MIS reporting.
 
 **Dataset Structure**
+
 **1. Customer Master**
 
 Contains customer-level information:
@@ -147,5 +148,6 @@ The analysis provides insights that can help management improve collection perfo
 - Conditional Formatting
 
 **Author**
+
 Dimpy Bhardwaj
 Aspiring Data Analyst | MIS Reporting | Excel | SQL | Python
